@@ -15,21 +15,34 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 ```
 import numpy as np
 
-# Define two NumPy arrays
-x = np.array([10, 20, 30, 40, 50])
-y = np.array([15, 20, 25, 35, 60])
+# Get input array
+arr = np.array([[9, 3, 7],
+                [4, 8, 2],
+                [6, 1, 5]])
 
-# Find indices where elements of x are greater than or equal to y
-indices = np.where(x >= y)
+# Sort each column in ascending order
+sorted_arr = np.sort(arr, axis=0)
 
-# Print the indices
-print("Indices:", indices[0])
+# Display original and sorted arrays
+print("Original Array:")
+print(arr)
+
+print("\nColumn-wise Sorted Array:")
+print(sorted_arr)
 
 ```
 ## Output
 ```
-Indices: [1 2 3]
+Original Array:
+[[9 3 7]
+ [4 8 2]
+ [6 1 5]]
+
+Column-wise Sorted Array:
+[[4 1 2]
+ [6 3 5]
+ [9 8 7]]
 
 ```
 ## Result
-The indices where elements of array x are greater than or equal to the corresponding elements of array y are 1, 2, and 3.
+Thus, the NumPy program successfully sorts the elements of each column of the given 2D array in ascending order using the np.sort() function with axis=0.
