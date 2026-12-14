@@ -31,12 +31,6 @@ print("Updated Array:")
 print(arr)
 
 ```
-##Sample Output
-```
-Enter a 2D array: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-Enter the new column: [10, 20, 30]
-
-```
 
 ## Output
 ```
