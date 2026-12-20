@@ -16,14 +16,13 @@ To write a Python program using **NumPy** that finds the indices where elements 
 ```
 import numpy as np
 
-# Define two NumPy arrays
 x = np.array([10, 20, 30, 40, 50])
 y = np.array([15, 20, 25, 35, 60])
 
-# Find indices where elements of x are greater than or equal to y
+
 indices = np.where(x >= y)
 
-# Print the indices
+
 print("Indices:", indices[0])
 
 ```
