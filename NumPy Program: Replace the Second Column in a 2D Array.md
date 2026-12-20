@@ -33,13 +33,8 @@ print(arr)
 ```
 
 ## Output
-```
-Updated Array:
-[[ 1 10  3]
- [ 4 20  6]
- [ 7 30  9]]
+<img width="1405" height="485" alt="{677561B4-B7B3-436E-93AD-5E9F40414853}" src="https://github.com/user-attachments/assets/33e16990-2b77-49e3-b5a8-74bbc8d8ec5b" />
 
-```
 
 
 ## Result
